@@ -1,8 +1,3 @@
-
-Marian Belani <marianbelani98@gmail.com>
-06:20 (0 minutes ago)
-to me
-
 require('dotenv').config();
 
 const {
